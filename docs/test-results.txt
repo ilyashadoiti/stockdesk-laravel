@@ -1,0 +1,19 @@
+StockDesk verification: 2026-12-29 UTC
+Laravel Framework 12.78.0
+PHP 8.4.27 (cli) (built: Oct 21 2026 07:53:46) (NTS)
+PASS GET /api/snapshot: live products and summary
+PASS 422 reject invalid quantity
+PASS 422 reject unknown product
+PASS 422 reject duplicate product
+PASS 422 reject price override
+PASS 422 reject insufficient stock
+PASS transaction rollback: earlier stock and order count unchanged
+PASS 201 valid draft: server-side prices, persisted order, synchronized stock and summary
+ALL API SMOKE TESTS PASSED
+
+Browser QA (headless Chromium 156; viewport 1440 and 390px)
+PASS dashboard loads real database
+PASS product search and empty results
+PASS multiple items, duplicate exclusion, client totals, submit, real persistence after reload
+PASS 390px mobile layout: no horizontal page overflow
+PASS browser console: no uncaught page errors
